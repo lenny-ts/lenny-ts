@@ -54,8 +54,8 @@
 
 | Project | Version | Date | Notes |
 |:---|---:|---:|:---|
+| [league_profile_tool](https://github.com/lenny-ts/league_profile_tool/releases/tag/v2.0.2) | v2.0.2 | 2026-11-30 | `League Profile Tool v2.0.2` |
 | [caddy-analyzer](https://github.com/lenny-ts/caddy-analyzer/releases/tag/v0.10.1) | v0.10.1 | 2026-11-21 | `v0.10.1` |
-| [league_profile_tool](https://github.com/lenny-ts/league_profile_tool/releases/tag/v2.0.1) | v2.0.1 | 2026-10-11 | `League Profile Tool v2.0.1` |
 | [Spotify-Playlist-Reader](https://github.com/lenny-ts/Spotify-Playlist-Reader/releases/tag/1.3) | 1.3 | 2024-09-24 | `1.3` |
 
 <!-- DEPLOY_JOURNAL_END -->
