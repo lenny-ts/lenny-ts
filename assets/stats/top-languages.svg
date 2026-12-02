@@ -21,11 +21,11 @@
   <text class="value" x="24" y="65" font-size="13">Go</text>
   <text class="label" x="432" y="65" text-anchor="end" font-size="12">50.9%</text>
   <rect class="track" x="24" y="71" width="408" height="5" rx="2.5" />
-  <rect x="24" y="71" width="207.77" height="5" rx="2.5" fill="#8250df" />
+  <rect x="24" y="71" width="207.74" height="5" rx="2.5" fill="#8250df" />
   <text class="value" x="24" y="94" font-size="13">TypeScript</text>
   <text class="label" x="432" y="94" text-anchor="end" font-size="12">29.3%</text>
   <rect class="track" x="24" y="100" width="408" height="5" rx="2.5" />
-  <rect x="24" y="100" width="119.66" height="5" rx="2.5" fill="#2f81f7" />
+  <rect x="24" y="100" width="119.70" height="5" rx="2.5" fill="#2f81f7" />
   <text class="value" x="24" y="123" font-size="13">CSS</text>
   <text class="label" x="432" y="123" text-anchor="end" font-size="12">7.2%</text>
   <rect class="track" x="24" y="129" width="408" height="5" rx="2.5" />
@@ -33,7 +33,7 @@
   <text class="value" x="24" y="152" font-size="13">JavaScript</text>
   <text class="label" x="432" y="152" text-anchor="end" font-size="12">5.1%</text>
   <rect class="track" x="24" y="158" width="408" height="5" rx="2.5" />
-  <rect x="24" y="158" width="20.81" height="5" rx="2.5" fill="#d29922" />
+  <rect x="24" y="158" width="20.80" height="5" rx="2.5" fill="#d29922" />
   <text class="value" x="24" y="181" font-size="13">Java</text>
   <text class="label" x="432" y="181" text-anchor="end" font-size="12">3.5%</text>
   <rect class="track" x="24" y="187" width="408" height="5" rx="2.5" />
