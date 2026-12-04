@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="240" viewBox="0 0 460 240" role="img" aria-labelledby="title description">
   <title id="title">GitHub statistics</title>
-  <desc id="description">Public repositories: 23. Stars earned: 103. Repository forks: 13. Followers: 29. Rank: A (formula percentile: 18.4). Rank inputs: 1295 commits and 4 reviews in the past year, 171 pull requests and 100 issues in total. An activity indicator, not a code quality assessment.</desc>
+  <desc id="description">Public repositories: 23. Stars earned: 103. Repository forks: 13. Followers: 28. Rank: A (formula percentile: 18.3). Rank inputs: 1315 commits and 4 reviews in the past year, 176 pull requests and 100 issues in total. An activity indicator, not a code quality assessment.</desc>
   <style>
     .background { fill: #ffffff; stroke: #d1d9e0; }
     .heading { fill: #8250df; }
@@ -25,7 +25,7 @@
   <text class="label" x="24" y="145" font-size="14">Repository forks</text>
   <text class="value" x="265" y="145" text-anchor="end" font-size="16" font-weight="600">13</text>
   <text class="label" x="24" y="180" font-size="14">Followers</text>
-  <text class="value" x="265" y="180" text-anchor="end" font-size="16" font-weight="600">29</text>
+  <text class="value" x="265" y="180" text-anchor="end" font-size="16" font-weight="600">28</text>
   <circle class="track" cx="370" cy="119" r="49" />
   <circle class="background" cx="370" cy="119" r="43" />
   <text class="heading" x="370" y="130" text-anchor="middle" font-size="32" font-weight="700">A</text>
